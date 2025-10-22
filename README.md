@@ -1,117 +1,222 @@
-![Status](https://img.shields.io/badge/status-up-brightgreen) ![Gender](https://img.shields.io/badge/gender-%F0%9F%A4%B5-lightgrey)
-[![Open Source? Yes!](https://badgen.net/badge/Open%20Source%20%3F/Yes%21/green?icon=github)](https://github.com/Naereen/badges/)
-![Visitors](https://komarev.com/ghpvc/?username=JonathanJR)
+<div align="center">
 
-### Hi, my name is Jonathan 👋 and I ❤️ Software Development
-- **Android Mobile Engineer** at GPS Insight (Ireland)
-- **Graduate Software Engineer** at University of Huelva
+# 👨‍💻 Jonathan Jiménez Reina
 
-**Field of interests**: Android, Kotlin, Jetpack Compose, Kotlin Multiplatform, Java, DevOps
+### Senior Android Mobile Engineer | Kotlin & Jetpack Compose Specialist
 
-Take a look to my CV 📝 -> [![View CV](https://img.shields.io/badge/CV-148EFF?style=for-the-badge&logo=Battle.net&logoColor=white)](https://drive.google.com/file/d/1wWVwZfn38CJU1JGvA9P8crON1hFVM-8a/view?usp=sharing)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathanjimrei/)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/yoni_gilena)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jonathan.jimenezreina/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonathanjimenezreina@gmail.com)
 
-## Skills 🛠️
-- **Languages**: Java, Kotlin, [Jetpack Compose](https://www.udemy.com/certificate/UC-74b5ac89-867a-4e82-a82a-5c42fe375721/), [TypeScript](https://www.udemy.com/certificate/UC-2e5a4a20-72a4-476f-bbd2-d94189d59d07/), [HTML](https://www.udemy.com/certificate/UC-2e5a4a20-72a4-476f-bbd2-d94189d59d07/), CSS, JavaScript, jQuery
-- **Frameworks**: [Angular](https://www.udemy.com/certificate/UC-c038575f-81b8-4ffd-ae56-95b9fe2b3a98/), [Ionic](https://www.udemy.com/certificate/UC-7d26dee4-1ec6-413e-afff-fc8c44c20f90/), [BootStrap](https://www.udemy.com/certificate/UC-ba18aa30-4912-425f-a6b9-6fa1aa1f7489/)
-- **Dev Platform**: [Firebase](https://www.udemy.com/certificate/UC-2e5a4a20-72a4-476f-bbd2-d94189d59d07/)
-- **IDE's**: Android Studio, Visual Studio Code, Sublime Text, Eclipse, NetBeans
-- **DevOps**: Windows, Linux, Git, REST API
+![Profile Views](https://komarev.com/ghpvc/?username=JonathanJR&color=blueviolet&style=for-the-badge)
 
+</div>
 
-## Work experience 👔
-| Job Position                  | Company        | Field                           | Work Period                |
-| ----------------------------- | -------------- | ------------------------------- | -------------------------- |
-| Senior Android Mobile Engineer| GPS INSIGTH    | Android Engineer                | **14.10.2022 — until now** |
-| Mid Android Mobile Engineer   | PASSPORTER     | Android Engineer                | 01.03.2022 - 14.10.2022    |
-| Mid Android Mobile Engineer   | NTT DATA       | Android Engineer for INDITEX    | 26.10.2020 — 01.03.2022    |
-| Freelance                     |        -       | Full Stack Web and Android      | 01.12.2019 — 26.10.2020    |
+---
 
-More about work experience in my [LinkedIn](https://www.linkedin.com/in/jonathanjimrei/)
+## 🚀 About Me
 
+> Passionate Android Engineer specializing in modern Android development with **Kotlin**, **Jetpack Compose**, and **Kotlin Multiplatform**
 
-## Education 🎓
-- **Degree** in Computer Software Engineering at Huelva, Spain - Higher Technical School of Engineering (2016 - 2020)
-  - [Digital Title Certificate](https://drive.google.com/file/d/1pL3V_JZfEWuqxvthbUt2aRGddYyPfop9/view?usp=sharing) 
+- 🏢 **Senior Android Mobile Engineer** @ GPS Insight (Ireland)
+- 🎓 **Graduate Software Engineer** @ University of Huelva
+- 💡 Building scalable, user-centric mobile applications
+- 🌱 Constantly learning and exploring new technologies
 
-More about education in my [LinkedIn](https://www.linkedin.com/in/jonathanjimrei/).
+📄 **[View My CV](https://drive.google.com/file/d/1wWVwZfn38CJU1JGvA9P8crON1hFVM-8a/view?usp=sharing)**
 
-## Projects 🐾
+---
 
-<!-- start angular web gilena informa -->
+## 🛠️ Tech Stack
+
+### Mobile Development
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![KMP](https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+
+### Web Development
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### Tools & Platforms
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JonathanJR&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JonathanJR&layout=compact&theme=radical&hide_border=true&langs_count=8)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=JonathanJR&theme=radical&hide_border=true)
+
+</div>
+
+---
+
+## 💼 Professional Experience
+
+| Position | Company | Duration | Focus |
+|----------|---------|----------|-------|
+| 🔹 **Senior Android Engineer** | GPS Insight | Oct 2022 - Present | Android Development |
+| 🔹 **Mid Android Engineer** | Passporter | Mar 2022 - Oct 2022 | Android Development |
+| 🔹 **Mid Android Engineer** | NTT Data | Oct 2020 - Mar 2022 | Android for Inditex |
+| 🔹 **Freelance Developer** | Self-Employed | Dec 2019 - Oct 2020 | Full Stack & Android |
+
+> 📌 [More details on LinkedIn](https://www.linkedin.com/in/jonathanjimrei/)
+
+---
+
+## 🎓 Education
+
+**🎓 B.Sc. in Computer Software Engineering**
+*University of Huelva, Spain (2016 - 2020)*
+[📜 Digital Certificate](https://drive.google.com/file/d/1pL3V_JZfEWuqxvthbUt2aRGddYyPfop9/view?usp=sharing)
+
+---
+
+## 📜 Certifications
+
+### Mobile Development
+- ✅ [Kotlin Multiplatform & Compose Multiplatform: Curso Definitivo desde 0](https://www.appcademy.dev/certificates/cert_7VrcA8Rl) - Appcademy
+- ✅ [Firebase para Android con Kotlin](https://www.appcademy.dev/certificates/cert_GeAUz7PA) - Appcademy
+- ✅ [Jetpack Compose: Ultimate course from 0](https://www.udemy.com/certificate/UC-74b5ac89-867a-4e82-a82a-5c42fe375721/) - Udemy
+
+### Web Development
+- ✅ [Ionic 6+: Create IOS, Android and PWAs](https://www.udemy.com/certificate/UC-7d26dee4-1ec6-413e-afff-fc8c44c20f90/) - Udemy
+- ✅ [TypeScript, Angular, Storage, Firebase](https://www.udemy.com/certificate/UC-2e5a4a20-72a4-476f-bbd2-d94189d59d07/) - Udemy
+- ✅ [Angular: From Zero to Expert](https://www.udemy.com/certificate/UC-c038575f-81b8-4ffd-ae56-95b9fe2b3a98/) - Udemy
+- ✅ [Bootstrap 4 | Web design with Bootstrap](https://www.udemy.com/certificate/UC-ba18aa30-4912-425f-a6b9-6fa1aa1f7489/) - Udemy
+
+---
+
+## 🚀 Featured Projects
+
 <details>
-<summary><b> Your town informs (Web APP - Angular) :point_right: </b></summary>
-  <br>
-  <p>This application was born from the need to provide communication services between city council workers and neighbors.
+<summary><b>🌐 Your Town Informs - Web Application (Angular + Firebase)</b></summary>
 
-It is built using TypeScript under the Angular framework, using Firebase for hosting and databases. With this application you can send communications and edit them in real time, in addition, you can check incidents, queries or proposals made by neighbors from the mobile app. These communications from neighbors can be answered through the web panel and a notification will be sent to the mobile device that created it.
+<br>
 
-You can check the history of communications as well as block undesirable users.</p>
-  <br>
-  <img src="https://user-images.githubusercontent.com/19192017/142044720-2608a7fe-86cc-4f35-945c-a42c0558af3c.gif" alt="web angular"/>
-  <br>
-  <br>
+**Description:** A comprehensive communication platform connecting city council workers with residents.
+
+**Tech Stack:** TypeScript, Angular, Firebase (Hosting & Database)
+
+**Features:**
+- ✨ Real-time communications management
+- 📱 Incident, query, and proposal handling from mobile app
+- 🔔 Push notification system
+- 📊 Communication history tracking
+- 🚫 User management and moderation
+
+<br>
+
+![Web App Demo](https://user-images.githubusercontent.com/19192017/142044720-2608a7fe-86cc-4f35-945c-a42c0558af3c.gif)
+
 </details>
-<!-- end angular web gilena informa -->
 
-<!-- start ionic mobile gilena informa -->
 <details>
-<summary><b> Your town informs (Mobile APP - Ionic) :point_right: </b></summary>
-  <br>
-  <p>This application was born from the need to provide communication services between city council workers and neighbors.
+<summary><b>📱 Your Town Informs - Mobile App (Ionic + Firebase)</b></summary>
 
-It is built using TypeScript under the Ionic framework, using Firebase as a database and many other functionalities. With this application you can consult communications in real time, in addition, you can send incidents (with image and location through google maps), queries or proposals and they will be saved in your user profile with the answers sent by the city council workers. These responses arrive as a notification on the user's mobile device.</p>
-  <br>
-  <div align="center">
-    <img src="https://user-images.githubusercontent.com/19192017/142046829-65eee6f9-d095-40c1-8aaf-95073c6ff40f.gif" alt="ionic" height="650" />
-  </div>
-  <br>
-  <br>
+<br>
+
+**Description:** Mobile companion app for citizens to communicate with their local government.
+
+**Tech Stack:** TypeScript, Ionic Framework, Firebase, Google Maps API
+
+**Features:**
+- 📬 Real-time communication feed
+- 📸 Incident reporting with images and geolocation
+- 🗺️ Google Maps integration
+- 🔔 Push notifications for responses
+- 👤 User profile with history tracking
+
+<br>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/19192017/142046829-65eee6f9-d095-40c1-8aaf-95073c6ff40f.gif" alt="Mobile App Demo" height="650" />
+</div>
+
 </details>
-<!-- end ionic mobile gilena informa -->
 
-<!-- start algorithms -->
 <details>
-<summary><b> Java App to study algorithms :point_right: </b></summary>
-  <br>
-  <div align="center">
-    <img src="https://user-images.githubusercontent.com/19192017/142050768-9836ec62-910c-45fb-bb32-29fd297daa6d.png" alt="alg1" />
-    <br><br>
-    <img src="https://user-images.githubusercontent.com/19192017/142050779-c75f71d2-0785-4716-ae77-3eedafaaf0fe.png" alt="alg2" />
-  </div>
-  <br>
-    <div align="center">
-        <a href="https://github.com/JonathanJR/Algoritmos_DYV_y_Voraces">Repository link</a>
-    </div>
-  <br>
-</details>
-<!-- end algorithms -->
+<summary><b>🧮 Algorithm Visualization Tool (Java)</b></summary>
 
-<!-- start artificial inteligence -->
+<br>
+
+**Description:** Educational application for studying and visualizing algorithm performance.
+
+**Tech Stack:** Java, Swing
+
+<br>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/19192017/142050768-9836ec62-910c-45fb-bb32-29fd297daa6d.png" alt="Algorithm Tool 1" />
+  <br><br>
+  <img src="https://user-images.githubusercontent.com/19192017/142050779-c75f71d2-0785-4716-ae77-3eedafaaf0fe.png" alt="Algorithm Tool 2" />
+</div>
+
+<br>
+
+**[📂 View Repository](https://github.com/JonathanJR/Algoritmos_DYV_y_Voraces)**
+
+</details>
+
 <details>
-<summary><b> Java App to study pathfinding algorithms :point_right: </b></summary>
-  <br>
-  <div align="center">
-    <img src="https://user-images.githubusercontent.com/19192017/142050911-2a0c20ab-0bf0-4182-ab2b-590093147cc2.png" alt="art inteligence" />
-  </div>
-  <br>
-    <div align="center">
-        <a href="https://github.com/JonathanJR/Laberinto_Algoritmos_de_Busqueda">Repository link</a>
-    </div>
-  <br>
+<summary><b>🤖 Pathfinding Algorithm Visualizer (Java)</b></summary>
+
+<br>
+
+**Description:** Interactive tool for studying and visualizing pathfinding algorithms in AI.
+
+**Tech Stack:** Java, Swing
+
+<br>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/19192017/142050911-2a0c20ab-0bf0-4182-ab2b-590093147cc2.png" alt="Pathfinding Tool" />
+</div>
+
+<br>
+
+**[📂 View Repository](https://github.com/JonathanJR/Laberinto_Algoritmos_de_Busqueda)**
+
 </details>
-<!-- end artificial inteligence -->
 
-## Certifications 📜
-- [Kotlin Multiplatform & Compose Multiplatform: Curso Definitivo desde 0](https://www.appcademy.dev/certificates/cert_7VrcA8Rl) @ Appcademy
-- [Firebase para Android con Kotlin](https://www.appcademy.dev/certificates/cert_GeAUz7PA) @ Appcademy
-- [Jetpack Compose: Ultimate course from 0](https://www.udemy.com/certificate/UC-74b5ac89-867a-4e82-a82a-5c42fe375721/) @ Udemy
-- [ionic 6+: Create IOS, Android and PWAs applications with Angular](https://www.udemy.com/certificate/UC-7d26dee4-1ec6-413e-afff-fc8c44c20f90/) @ Udemy
-- [The Web Starts Here: TypeScript, Angular, Storage, Firebase](https://www.udemy.com/certificate/UC-2e5a4a20-72a4-476f-bbd2-d94189d59d07/) @ Udemy
-- [Angular: From Zero to Expert (Legacy)](https://www.udemy.com/certificate/UC-c038575f-81b8-4ffd-ae56-95b9fe2b3a98/) @ Udemy
-- [Bootstrap 4 | All about web design with BOOTSTRAP](https://www.udemy.com/certificate/UC-ba18aa30-4912-425f-a6b9-6fa1aa1f7489/) @ Udemy
+---
 
+## 📫 Let's Connect!
 
-## Contact Me on Social Media 📫
+<div align="center">
 
-[![Linkedin Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&link=https://www.linkedin.com/in/jonathanjimrei/)](https://www.linkedin.com/in/jonathanjimrei/) [![Twitter Badge](https://img.shields.io/badge/JonathanJR-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&link=https://twitter.com/yoni_gilena)](https://twitter.com/yoni_gilena)  [![Instagram Badge](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&link=https://www.instagram.com/jonathan.jimenezreina/)](https://www.instagram.com/jonathan.jimenezreina/)  [![Instagram Badge](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white&link=https://www.facebook.com/jonathan.jimenezreina)](https://www.facebook.com/jonathan.jimenezreina) [![Gmail Badge](https://img.shields.io/badge/Contact_me_here-D14836?style=for-the-badge&logo=gmail&logoColor=white&link=mailto:jonathanjimenezreina@gmail.com)](mailto:jonathanjimenezreina@gmail.com)
+**I'm always open to interesting conversations and collaboration opportunities!**
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathanjimrei/)
+[![Twitter](https://img.shields.io/badge/Twitter-Follow_Me-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/yoni_gilena)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonathanjimenezreina@gmail.com)
+
+<br>
+
+**⭐ If you find my work interesting, feel free to star my repositories!**
+
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
+</div>
