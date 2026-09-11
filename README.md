@@ -2,12 +2,13 @@
 
 # 👨‍💻 Jonathan Jiménez Reina
 
-### Senior Android Mobile Engineer | Kotlin & Jetpack Compose Specialist
+### Senior Android Engineer | Kotlin, Jetpack Compose & Kotlin Multiplatform
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathanjimrei/)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/yoni_gilena)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jonathan.jimenezreina/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonathanjimenezreina@gmail.com)
+[![Website](https://img.shields.io/badge/Website-jonathandevapps.com-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jonathandevapps.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=JonathanJR&color=blueviolet&style=for-the-badge)
 
@@ -17,12 +18,14 @@
 
 ## 🚀 About Me
 
-> Passionate Android Engineer specializing in modern Android development with **Kotlin**, **Jetpack Compose**, and **Kotlin Multiplatform**
+> Senior Android Engineer with 5+ years building and shipping high-quality mobile apps with **Kotlin**, **Jetpack Compose** and **Kotlin Multiplatform**
 
-- 🏢 **Senior Android Mobile Engineer** @ GPS Insight (Ireland)
-- 🎓 **Graduate Software Engineer** @ University of Huelva
-- 💡 Building scalable, user-centric mobile applications
-- 🌱 Constantly learning and exploring new technologies
+- 🏢 **Senior Android Engineer** @ Knowmad Mood, building for Atresmedia (Spain)
+- 🏆 Shipped for **Real Madrid**, **Atresmedia**, **INDITEX** and **GPS Insight**
+- 📺 Mobile and **Android TV**, from architecture and CI/CD to release
+- 🤖 **AI and LLM integration** (Gemini, Grok) and AI-powered workflows
+- 🎓 **B.Sc. Computer Software Engineering** @ University of Huelva
+- 🌍 Spanish (native), English (professional), French (basic)
 
 📄 **[View My CV](https://drive.google.com/file/d/1wWVwZfn38CJU1JGvA9P8crON1hFVM-8a/view?usp=sharing)**
 
@@ -36,6 +39,7 @@
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![KMP](https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Android TV](https://img.shields.io/badge/Android%20TV-3DDC84?style=for-the-badge&logo=androidtv&logoColor=white)
 
 ### Web Development
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -52,6 +56,8 @@
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 ---
 
@@ -59,10 +65,11 @@
 
 | Position | Company | Duration | Focus |
 |----------|---------|----------|-------|
-| 🔹 **Senior Android Engineer** | GPS Insight | Oct 2022 - Present | Android Development |
-| 🔹 **Mid Android Engineer** | Passporter | Mar 2022 - Oct 2022 | Android Development |
-| 🔹 **Mid Android Engineer** | NTT Data | Oct 2020 - Mar 2022 | Android for Inditex |
-| 🔹 **Freelance Developer** | Self-Employed | Dec 2019 - Oct 2020 | Full Stack & Android |
+| 🔹 **Senior Android Engineer** | Knowmad Mood (Atresmedia) | May 2026 - Present | Mobile & Android TV |
+| 🔹 **Senior Android Engineer** | Softtek (Real Madrid Official App) | Oct 2024 - Apr 2026 | Kotlin & Jetpack Compose |
+| 🔹 **Senior Android Engineer** | GPS Insight (FieldAware & Driver App) | Oct 2022 - Oct 2024 | Architecture & CI/CD |
+| 🔹 **Senior Android Engineer** | Passporter | Mar 2022 - Oct 2022 | Android Development |
+| 🔹 **Mid Android Engineer** | NTT DATA (INDITEX Client) | Jun 2020 - Mar 2022 | Android for Inditex |
 
 > 📌 [More details on LinkedIn](https://www.linkedin.com/in/jonathanjimrei/)
 
@@ -92,6 +99,30 @@
 ---
 
 ## 🚀 Featured Projects
+
+<details>
+<summary><b>🌿 Rugumap - Kotlin Multiplatform (Android & iOS)</b></summary>
+
+<br>
+
+**Description:** App built for CSIC/ICMAN in Cádiz to map the spread of the invasive Rugulopteryx alga along the coast.
+
+**Tech Stack:** Kotlin Multiplatform, Compose Multiplatform, Firebase
+
+</details>
+
+<details>
+<summary><b>🤖 AI Chatbot App - Android & iOS</b></summary>
+
+<br>
+
+**Description:** Published app with an AI chatbot built on the Gemini and Grok APIs.
+
+**Tech Stack:** Kotlin, Jetpack Compose, Kotlin Multiplatform, Gemini API, Grok API
+
+**[📱 Google Play](https://play.google.com/store/apps/developer?id=Jonathan+Dev+Apps)** | **[🍎 App Store](https://apps.apple.com/us/developer/jonathan-jimenez-reina/id1882757731)**
+
+</details>
 
 <details>
 <summary><b>🌐 Your Town Informs - Web Application (Angular + Firebase)</b></summary>
@@ -194,6 +225,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathanjimrei/)
 [![Twitter](https://img.shields.io/badge/Twitter-Follow_Me-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/yoni_gilena)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonathanjimenezreina@gmail.com)
+[![Website](https://img.shields.io/badge/Website-Visit-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jonathandevapps.com)
 
 <br>
 
