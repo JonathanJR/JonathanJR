@@ -27,7 +27,7 @@
 - 🎓 **B.Sc. Computer Software Engineering** @ University of Huelva
 - 🌍 Spanish (native), English (professional), French (basic)
 
-📄 **[View My CV](https://drive.google.com/file/d/1wWVwZfn38CJU1JGvA9P8crON1hFVM-8a/view?usp=sharing)**
+📄 **[View My CV](https://drive.google.com/file/d/1KKbe2ukjWIerGtnRP_N-qMf4fRqPS9kT/view?usp=sharing)**
 
 ---
 
