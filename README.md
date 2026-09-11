@@ -9,6 +9,8 @@
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jonathan.jimenezreina/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonathanjimenezreina@gmail.com)
 [![Website](https://img.shields.io/badge/Website-jonathandevapps.com-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jonathandevapps.com)
+[![Google Play](https://img.shields.io/badge/Google_Play-My_Apps-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=5122720377028338850)
+[![App Store](https://img.shields.io/badge/App_Store-My_Apps-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/us/developer/jonathan-jimenez-reina/id1882757731)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=JonathanJR&color=blueviolet&style=for-the-badge)
 
@@ -109,18 +111,27 @@
 
 **Tech Stack:** Kotlin Multiplatform, Compose Multiplatform, Firebase
 
+**[📱 Google Play](https://play.google.com/store/apps/details?id=com.jonathandevapps.rugumap)** | **[🍎 App Store](https://apps.apple.com/us/app/rugu-map/id6760668317)**
+
 </details>
 
 <details>
-<summary><b>🤖 AI Chatbot App - Android & iOS</b></summary>
+<summary><b>🏠 Renta Clara - Kotlin Multiplatform (Android, iOS & Web)</b></summary>
 
 <br>
 
-**Description:** Published app with an AI chatbot built on the Gemini and Grok APIs.
+**Description:** Rental management platform for Spanish landlords, with native mobile apps and a web app kept in sync.
 
-**Tech Stack:** Kotlin, Jetpack Compose, Kotlin Multiplatform, Gemini API, Grok API
+**Tech Stack:** Kotlin Multiplatform, Compose Multiplatform, Ktor, Koin, Room, Supabase
 
-**[📱 Google Play](https://play.google.com/store/apps/developer?id=Jonathan+Dev+Apps)** | **[🍎 App Store](https://apps.apple.com/us/developer/jonathan-jimenez-reina/id1882757731)**
+**Features:**
+- 🏘️ Properties, contracts, tenants and finances in one place
+- 📄 Deposits and guarantees under the Spanish LAU, rent updated with the CPI
+- 🧾 Receipts captured with the camera, assigned to a property and marked as deductible
+- 📊 Tax reports in one click, ready for your accountant
+- 🤖 ClaraAI, a built-in assistant that answers about your real profitability
+
+**[🌐 rentaclara.es](https://www.rentaclara.es)** | **[📱 Google Play](https://play.google.com/store/apps/details?id=com.jonathandevapps.rentaclara)** | **[🍎 App Store](https://apps.apple.com/us/app/renta-clara-gesti%C3%B3n-alquiler/id6760124264)**
 
 </details>
 
@@ -226,6 +237,8 @@
 [![Twitter](https://img.shields.io/badge/Twitter-Follow_Me-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/yoni_gilena)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonathanjimenezreina@gmail.com)
 [![Website](https://img.shields.io/badge/Website-Visit-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jonathandevapps.com)
+[![Google Play](https://img.shields.io/badge/Google_Play-Browse-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=5122720377028338850)
+[![App Store](https://img.shields.io/badge/App_Store-Browse-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)](https://apps.apple.com/us/developer/jonathan-jimenez-reina/id1882757731)
 
 <br>
 
